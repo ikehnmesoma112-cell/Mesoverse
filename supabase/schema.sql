@@ -176,6 +176,12 @@ create policy "Public insert contact messages" on public.contact_messages for in
 create policy "Admins read contact messages" on public.contact_messages for select
   using (public.is_admin());
 
+-- Table privileges are required in addition to the row-level security policies above.
+grant select on public.site_settings, public.projects, public.journal_posts, public.currently_building, public.journey_milestones
+  to anon, authenticated;
+grant insert, update, delete on public.site_settings, public.projects, public.journal_posts, public.currently_building, public.journey_milestones
+  to authenticated;
+
 -- Storage bucket: create in Supabase dashboard named `media` (public read).
 -- Storage policies for the `media` bucket:
 insert into storage.buckets (id, name, public)

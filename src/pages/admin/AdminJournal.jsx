@@ -11,6 +11,7 @@ export default function AdminJournal() {
   const [form, setForm] = useState(empty());
   const [editingId, setEditingId] = useState(null);
   const [saving, setSaving] = useState(false);
+  const [imageUploading, setImageUploading] = useState(false);
   const [error, setError] = useState('');
   const posts = [...content.journalPosts].sort((a,b)=>String(b.postDate).localeCompare(String(a.postDate)));
 
@@ -20,6 +21,7 @@ export default function AdminJournal() {
 
   const save = async (publishState = form.published) => {
     setError('');
+    if (imageUploading) return setError('Please wait for the image upload to finish.');
     if (!form.title.trim()) return setError('Title is required.');
     if (!form.caption.trim()) return setError('Caption is required.');
     setSaving(true);
@@ -50,15 +52,15 @@ export default function AdminJournal() {
           <div className="field"><label>Date</label><input type="date" value={form.postDate || ''} onChange={(e)=>set('postDate', e.target.value)} /></div>
           <div className="field span-2"><label>Caption</label><input value={form.caption} onChange={(e)=>set('caption', e.target.value)} /></div>
           <div className="field span-2"><label>Longer description (optional)</label><textarea value={form.description} onChange={(e)=>set('description', e.target.value)} /></div>
-          <div className="field span-2"><AdminImageField label="Journal image" value={form.imagePath} onChange={(v)=>set('imagePath', v)} folder="journal" previewAlt={form.title || 'Journal preview'} /></div>
+          <div className="field span-2"><AdminImageField label="Journal image" value={form.imagePath} onChange={(v)=>set('imagePath', v)} folder="journal" previewAlt={form.title || 'Journal preview'} disabled={saving} onUploadingChange={setImageUploading} /></div>
           <div className="field"><label>External link (optional)</label><input type="url" value={form.externalUrl} onChange={(e)=>set('externalUrl', e.target.value)} placeholder="https://..." /></div>
           <div className="field"><label>YouTube embed URL (optional)</label><input type="url" value={form.embedUrl} onChange={(e)=>set('embedUrl', e.target.value)} placeholder="https://www.youtube.com/embed/..." /></div>
           <label className="admin-check span-2"><input type="checkbox" checked={form.published} onChange={(e)=>set('published', e.target.checked)} /> Published</label>
         </div>
         <div className="admin-actions" style={{ marginTop: '1rem' }}>
-          <button className="btn btn-secondary btn-sm" type="button" disabled={saving} onClick={()=>save(false)}>Save draft</button>
-          <button className="btn btn-primary btn-sm" type="button" disabled={saving} onClick={()=>save(true)}>{saving ? 'Saving...' : 'Publish / Save'}</button>
-          {editingId ? <button className="btn btn-ghost btn-sm" type="button" onClick={reset}>Cancel edit</button> : null}
+          <button className="btn btn-secondary btn-sm" type="button" disabled={saving || imageUploading} onClick={()=>save(false)}>Save draft</button>
+          <button className="btn btn-primary btn-sm" type="button" disabled={saving || imageUploading} onClick={()=>save(true)}>{saving ? 'Saving...' : 'Publish / Save'}</button>
+          {editingId ? <button className="btn btn-ghost btn-sm" type="button" disabled={saving || imageUploading} onClick={reset}>Cancel edit</button> : null}
         </div>
         {error ? <div className="form-status error">{error}</div> : null}
       </div>

@@ -84,7 +84,7 @@ export default function HomePage() {
           <div className="grid-3">
             {recentPosts.map((post) => (
               <article key={post.id} className="card card-hover">
-                <PlaceholderImage src={post.imagePath} fallback="/images/journal/journal-placeholder.svg" alt={post.title} style={{ width: '100%', aspectRatio: '4/5', objectFit: 'cover' }} />
+                <PlaceholderImage src={post.imagePath} fallback="/images/journal/journal-placeholder.svg" alt={post.title} className="journal-card-image" />
                 <div style={{ padding: '1.5rem' }}>
                   <p className="tag" style={{ marginBottom: '0.75rem' }}>{post.category}</p>
                   <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.8rem', fontWeight: 500, marginBottom: '0.5rem' }}>{post.title}</h3>

@@ -52,7 +52,7 @@ export default function JournalPostPage() {
       <section className="section" style={{ paddingTop: '1rem' }}>
         <div className="container" style={{ maxWidth: '900px' }}>
           <div className="card" style={{ padding: '1rem', marginBottom: '2rem' }}>
-            <PlaceholderImage src={post.imagePath} fallback="/images/journal/journal-placeholder.svg" alt={post.title} style={{ width: '100%', borderRadius: '18px', maxHeight: '720px', objectFit: 'cover' }} />
+            <PlaceholderImage src={post.imagePath} fallback="/images/journal/journal-placeholder.svg" alt={post.title} className="journal-post-image" style={{ borderRadius: '18px' }} />
           </div>
           {post.description ? <p style={{ color: 'var(--text-muted)', lineHeight: 1.9, marginBottom: '1.5rem' }}>{post.description}</p> : null}
           {embed ? (

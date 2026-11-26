@@ -55,3 +55,9 @@ create policy "Admins update media" on storage.objects
 drop policy if exists "Admins delete media" on storage.objects;
 create policy "Admins delete media" on storage.objects
   for delete using (bucket_id = 'media' and public.is_admin());
+
+-- Table privileges are required in addition to the row-level security policies above.
+grant select on public.site_settings, public.projects, public.journal_posts, public.currently_building, public.journey_milestones
+  to anon, authenticated;
+grant insert, update, delete on public.site_settings, public.projects, public.journal_posts, public.currently_building, public.journey_milestones
+  to authenticated;

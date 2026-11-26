@@ -46,7 +46,7 @@ export default function InsideMesoVersePage() {
                 {shown.map((post) => (
                   <article key={post.id} className="card card-hover">
                     <Link to={`/inside-mesoverse/${post.slug}`}>
-                      <PlaceholderImage src={post.imagePath} fallback="/images/journal/journal-placeholder.svg" alt={post.title} style={{ width: '100%', aspectRatio: '4/5', objectFit: 'cover' }} />
+                      <PlaceholderImage src={post.imagePath} fallback="/images/journal/journal-placeholder.svg" alt={post.title} className="journal-card-image" />
                     </Link>
                     <div style={{ padding: '1.5rem' }}>
                       <p className="tag" style={{ marginBottom: '0.75rem' }}>{post.category}</p>

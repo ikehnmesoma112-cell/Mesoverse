@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { useContent } from '../../context/ContentContext';
 import { getMediaUrl } from '../../lib/cms';
 
-export default function AdminImageField({ label, value, onChange, folder = 'uploads', previewAlt = 'Preview' }) {
+export default function AdminImageField({ label, value, onChange, folder = 'uploads', previewAlt = 'Preview', disabled = false, onUploadingChange }) {
   const { uploadMedia } = useContent();
   const [uploading, setUploading] = useState(false);
   const [error, setError] = useState('');
@@ -13,6 +13,7 @@ export default function AdminImageField({ label, value, onChange, folder = 'uplo
     if (!file) return;
     setError('');
     setUploading(true);
+    onUploadingChange?.(true);
     try {
       const path = await uploadMedia(file, folder);
       onChange(path);
@@ -20,6 +21,7 @@ export default function AdminImageField({ label, value, onChange, folder = 'uplo
       setError(err.message || 'Upload failed.');
     } finally {
       setUploading(false);
+      onUploadingChange?.(false);
       e.target.value = '';
     }
   };
@@ -32,7 +34,7 @@ export default function AdminImageField({ label, value, onChange, folder = 'uplo
       <div style={{ display: 'flex', gap: '0.75rem', marginTop: '0.6rem', alignItems: 'center', flexWrap: 'wrap' }}>
         <label className="btn btn-secondary btn-sm" style={{ width: 'auto', cursor: 'pointer' }}>
           {uploading ? 'Uploading...' : 'Upload image'}
-          <input type="file" accept="image/*" onChange={onFile} style={{ display: 'none' }} disabled={uploading} />
+          <input type="file" accept="image/*" onChange={onFile} style={{ display: 'none' }} disabled={uploading || disabled} />
         </label>
         {value ? <button type="button" className="btn btn-ghost btn-sm" onClick={() => onChange('')}>Remove</button> : null}
       </div>
