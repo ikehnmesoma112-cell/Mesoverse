@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Project image placeholder">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#32152F"/>
+      <stop offset="100%" stop-color="#160D1D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#pbg)"/>
+  <rect x="56" y="56" width="1088" height="688" rx="24" fill="none" stroke="#F8EAF4" stroke-opacity="0.14"/>
+  <rect x="140" y="170" width="920" height="390" rx="20" fill="#F8EAF4" fill-opacity="0.06" stroke="#C4A5F2" stroke-opacity="0.18"/>
+  <path d="M220 500l150-150 120 110 150-170 180 210H220Z" fill="#E65AA8" fill-opacity="0.22"/>
+  <circle cx="360" cy="300" r="34" fill="#C4A5F2" fill-opacity="0.28"/>
+  <text x="600" y="650" text-anchor="middle" fill="#F8EAF4" font-family="Georgia, serif" font-size="38" letter-spacing="2">PROJECT IMAGE</text>
+</svg>

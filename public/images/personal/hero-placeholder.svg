@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-label="Portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#32152F"/>
+      <stop offset="55%" stop-color="#5B2450"/>
+      <stop offset="100%" stop-color="#160D1D"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E65AA8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C4A5F2" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" fill="url(#bg)"/>
+  <circle cx="700" cy="180" r="220" fill="url(#glow)"/>
+  <circle cx="180" cy="920" r="260" fill="#8F326E" fill-opacity="0.16"/>
+  <rect x="70" y="70" width="760" height="960" rx="28" fill="none" stroke="#F8EAF4" stroke-opacity="0.16"/>
+  <path d="M450 360c70 0 126 56 126 126s-56 126-126 126-126-56-126-126 56-126 126-126Zm0 292c132 0 240 74 282 182v86H168v-86c42-108 150-182 282-182Z" fill="#F8EAF4" fill-opacity="0.18"/>
+  <text x="450" y="985" text-anchor="middle" fill="#F8EAF4" font-family="Georgia, serif" font-size="34" letter-spacing="2">ADD YOUR PHOTO</text>
+  <text x="450" y="1025" text-anchor="middle" fill="#C4A5F2" font-family="Arial, sans-serif" font-size="20" letter-spacing="1">Hero portrait placeholder</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Creative work placeholder">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#32152F"/>
+      <stop offset="100%" stop-color="#1A1022"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#cbg)"/>
+  <rect x="80" y="80" width="1040" height="640" rx="24" fill="none" stroke="#C4A5F2" stroke-opacity="0.2"/>
+  <text x="600" y="410" text-anchor="middle" fill="#F8EAF4" font-family="Georgia, serif" font-size="42" letter-spacing="2">CREATIVE PLACEHOLDER</text>
+</svg>

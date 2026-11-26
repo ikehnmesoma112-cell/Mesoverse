@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000" role="img" aria-label="About portrait placeholder">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A1330"/>
+      <stop offset="100%" stop-color="#160D1D"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1000" fill="url(#bg2)"/>
+  <rect x="65" y="65" width="770" height="870" rx="28" fill="none" stroke="#C4A5F2" stroke-opacity="0.22"/>
+  <circle cx="450" cy="360" r="120" fill="#F8EAF4" fill-opacity="0.16"/>
+  <path d="M450 520c118 0 214 67 250 162v90H200v-90c36-95 132-162 250-162Z" fill="#F8EAF4" fill-opacity="0.14"/>
+  <text x="450" y="885" text-anchor="middle" fill="#F8EAF4" font-family="Georgia, serif" font-size="32" letter-spacing="2">ABOUT PHOTO</text>
+  <text x="450" y="922" text-anchor="middle" fill="#C4A5F2" font-family="Arial, sans-serif" font-size="18">Replace with your personal photograph</text>
+</svg>
