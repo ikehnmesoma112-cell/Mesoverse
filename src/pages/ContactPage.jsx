@@ -64,8 +64,8 @@ export default function ContactPage() {
             <SectionHeading label="Get in touch" title={<>Send a <em>message</em></>} intro="Use the form and I?ll get back to you as soon as I can. You can also reach me through the social links in the footer." />
             <div className="card" style={{ padding: '1.5rem', marginTop: '1.5rem' }}>
               <p style={{ color: 'var(--text-muted)', lineHeight: 1.8 }}>
-                <strong style={{ color: 'var(--blush)' }}>WhatsApp:</strong>{' '}
-                <a href={whatsapp} target="_blank" rel="noreferrer noopener" style={{ color: 'var(--lavender)' }}>{whatsapp.replace('https://wa.me/', '').replace(/^234/, '0') || 'WhatsApp'}</a>
+                <strong style={{ color: 'var(--berry)' }}>WhatsApp:</strong>{' '}
+                <a href={whatsapp} target="_blank" rel="noreferrer noopener" style={{ color: 'var(--berry)' }}>{whatsapp.replace('https://wa.me/', '').replace(/^234/, '0') || 'WhatsApp'}</a>
               </p>
               <p style={{ color: 'var(--text-dim)', lineHeight: 1.8, marginTop: '0.75rem', fontSize: '0.92rem' }}>
                 Contact form delivery is powered by Formspree.

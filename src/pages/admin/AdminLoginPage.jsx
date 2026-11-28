@@ -31,10 +31,10 @@ export default function AdminLoginPage() {
   };
 
   return (
-    <div style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', padding: '2rem 1rem', background: 'linear-gradient(180deg, #1a0f22 0%, #160D1D 100%)' }}>
+    <div style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', padding: '2rem 1rem', background: 'var(--bg-deep)' }}>
       <div className="card" style={{ width: 'min(520px, 100%)', padding: '2rem' }}>
         <p className="section-label">Private access</p>
-        <h1 style={{ fontFamily: 'var(--font-display)', fontSize: '3rem', fontWeight: 500, marginBottom: '0.75rem' }}>MESOVERSE Admin</h1>
+        <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.8rem, 6vw, 2.6rem)', fontWeight: 500, marginBottom: '0.75rem' }}>MESOVERSE Admin</h1>
         <p className="muted" style={{ marginBottom: '1.5rem', lineHeight: 1.8 }}>
           This dashboard is private. Sign in with the admin account configured in Supabase.
         </p>

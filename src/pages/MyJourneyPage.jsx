@@ -19,7 +19,7 @@ export default function MyJourneyPage() {
           <div style={{ display: 'grid', gap: '1.25rem' }}>
             {milestones.map((item, index) => (
               <article key={item.id} className="card" style={{ padding: '1.75rem', display: 'grid', gridTemplateColumns: 'auto 1fr', gap: '1.25rem', alignItems: 'start' }}>
-                <div style={{ width: '44px', height: '44px', borderRadius: '50%', display: 'grid', placeItems: 'center', background: 'rgba(230,90,168,0.14)', color: 'var(--lavender)', fontWeight: 700, border: '1px solid rgba(230,90,168,0.24)' }}>
+                <div style={{ width: '44px', height: '44px', borderRadius: '50%', display: 'grid', placeItems: 'center', background: 'var(--blush)', color: 'var(--berry)', fontWeight: 700, border: '1px solid var(--border)' }}>
                   {index + 1}
                 </div>
                 <div>

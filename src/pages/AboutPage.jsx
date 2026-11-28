@@ -42,7 +42,7 @@ export default function AboutPage() {
             <p className="section-label">Growing skills</p>
             <div style={{ display: 'grid', gap: '1rem' }}>
               {about.skills.map((skill) => (
-                <div key={skill.label} style={{ display: 'flex', justifyContent: 'space-between', gap: '1rem', borderBottom: '1px solid rgba(196,165,242,0.1)', paddingBottom: '0.75rem' }}>
+                <div key={skill.label} style={{ display: 'flex', justifyContent: 'space-between', gap: '1rem', borderBottom: '1px solid var(--border)', paddingBottom: '0.75rem' }}>
                   <span>{skill.label}</span>
                   <span className="muted">{skill.level}</span>
                 </div>

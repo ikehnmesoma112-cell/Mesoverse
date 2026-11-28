@@ -10,7 +10,7 @@
   border-bottom: 1px solid transparent;
 }
 .nav.scrolled, .nav.menu-open {
-  background: rgba(22, 13, 29, 0.78);
+  background: rgba(255, 249, 247, 0.94);
   backdrop-filter: blur(18px);
   border-bottom-color: var(--border);
 }
@@ -28,12 +28,12 @@
   font-size: clamp(1.7rem, 2.4vw, 2.2rem);
   font-weight: 600;
   letter-spacing: 0.08em;
-  color: var(--blush);
+  color: var(--berry);
   line-height: 1;
   text-decoration: none;
   white-space: nowrap;
 }
-.brand span { color: var(--lavender); font-style: italic; font-weight: 500; }
+.brand span { color: var(--rose); font-style: italic; font-weight: 500; }
 .nav-links { display: flex; align-items: center; gap: 0.35rem; }
 .nav-link {
   padding: 0.65rem 0.9rem;
@@ -44,8 +44,8 @@
   transition: color var(--transition), background var(--transition);
   position: relative;
 }
-.nav-link:hover, .nav-link.active { color: var(--blush); }
-.nav-link.active { background: rgba(196, 165, 242, 0.1); }
+.nav-link:hover, .nav-link.active { color: var(--berry); }
+.nav-link.active { background: var(--bg-deep); }
 .nav-link.active::after {
   content: '';
   position: absolute;
@@ -53,7 +53,7 @@
   right: 0.9rem;
   bottom: 0.45rem;
   height: 1px;
-  background: linear-gradient(90deg, var(--magenta), var(--lavender));
+  background: var(--rose);
   opacity: 0.8;
 }
 .nav-toggle {
@@ -62,7 +62,7 @@
   height: 46px;
   border-radius: 12px;
   border: 1px solid var(--border);
-  background: rgba(50, 21, 47, 0.35);
+  background: #FFFFFF;
   align-items: center;
   justify-content: center;
   flex-direction: column;
@@ -72,7 +72,7 @@
   display: block;
   width: 20px;
   height: 1.5px;
-  background: var(--blush);
+  background: var(--berry);
   transition: transform var(--transition), opacity var(--transition);
 }
 .nav-toggle.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
@@ -85,7 +85,7 @@
   top: calc(100% + 1px);
   left: 0;
   right: 0;
-  background: rgba(22, 13, 29, 0.96);
+  background: rgba(255, 249, 247, 0.98);
   backdrop-filter: blur(18px);
   border-bottom: 1px solid var(--border);
   padding: 1rem 1.25rem 1.5rem;
@@ -96,15 +96,15 @@
   padding: 0.9rem 0.5rem;
   font-size: 0.95rem;
   border-radius: 0;
-  border-bottom: 1px solid rgba(196, 165, 242, 0.08);
+  border-bottom: 1px solid var(--border);
 }
-.nav-mobile .nav-link.active { background: transparent; color: var(--lavender); }
+.nav-mobile .nav-link.active { background: transparent; color: var(--berry); }
 .nav-mobile .nav-link.active::after { left: 0; right: auto; width: 28px; bottom: 0.65rem; }
 
 .site-footer {
   padding: 4rem 0 1.5rem;
   border-top: 1px solid var(--border);
-  background: linear-gradient(180deg, rgba(50, 21, 47, 0.12), rgba(22, 13, 29, 0.5));
+  background: var(--bg-deep);
 }
 .footer-grid {
   display: grid;
@@ -113,24 +113,24 @@
   padding-bottom: 2.5rem;
 }
 .footer-brand p { margin-top: 1rem; color: var(--text-muted); max-width: 340px; line-height: 1.8; font-size: 0.95rem; }
-.footer-title { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--lavender); margin-bottom: 1rem; }
+.footer-title { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--berry); margin-bottom: 1rem; }
 .footer-links { display: flex; flex-direction: column; gap: 0.65rem; }
 .footer-links a, .footer-links span { color: var(--text-muted); font-size: 0.92rem; transition: color var(--transition); }
-.footer-links a:hover { color: var(--blush); }
+.footer-links a:hover { color: var(--berry); }
 .footer-socials { display: flex; flex-wrap: wrap; gap: 0.65rem; }
 .social-chip {
   display: inline-flex; align-items: center; justify-content: center;
   padding: 0.55rem 0.95rem; border-radius: 999px; font-size: 0.8rem; font-weight: 600;
-  color: var(--text-muted); border: 1px solid var(--border); background: rgba(248, 234, 244, 0.02);
+  color: var(--text-muted); border: 1px solid var(--border); background: #FFFFFF;
   transition: all var(--transition);
 }
-.social-chip:hover { color: var(--blush); border-color: rgba(230, 90, 168, 0.35); background: rgba(230, 90, 168, 0.08); }
+.social-chip:hover { color: var(--berry); border-color: var(--rose); background: var(--bg-deep); }
 .footer-bottom {
   display: flex; justify-content: space-between; gap: 1rem; align-items: center;
-  padding-top: 1.5rem; border-top: 1px solid rgba(196, 165, 242, 0.1);
+  padding-top: 1.5rem; border-top: 1px solid var(--border);
   color: var(--text-dim); font-size: 0.84rem;
 }
-.footer-bottom a { color: var(--lavender); }
+.footer-bottom a { color: var(--berry); }
 
 @media (max-width: 900px) {
   .nav-links { display: none; }

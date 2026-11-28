@@ -12,18 +12,18 @@ export default function HomePage() {
 
   return (
     <>
-      <section className="page-hero" style={{ paddingBottom: '5rem' }}>
-        <div className="container page-hero-inner" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '3rem', alignItems: 'center' }}>
+      <section className="page-hero home-hero">
+        <div className="container page-hero-inner home-hero-inner">
           <div>
             <p className="section-label">Welcome to {site.brand.name}</p>
-            <h1 className="section-title" style={{ fontSize: 'clamp(2.8rem, 7vw, 5.5rem)' }}>{site.brand.tagline}</h1>
-            <p className="section-intro" style={{ fontSize: '1.08rem' }}>{site.brand.supportingStatement}</p>
-            <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '2rem' }}>
+            <h1 className="section-title">{site.brand.tagline}</h1>
+            <p className="section-intro">{site.brand.supportingStatement}</p>
+            <div className="home-hero-actions">
               <a className="btn btn-primary" href="#home-intro">Explore MESOVERSE</a>
               <Link className="btn btn-secondary" to="/about">Get to Know Me</Link>
             </div>
           </div>
-          <div className="card" style={{ padding: '1rem' }}>
+          <div className="card home-hero-image">
             <PlaceholderImage src={site.images.heroPortrait} fallback="/images/personal/hero-placeholder.svg" alt="Portrait placeholder for Nmesoma" style={{ width: '100%', borderRadius: '18px', aspectRatio: '4/5', objectFit: 'cover' }} />
           </div>
         </div>
@@ -38,9 +38,9 @@ export default function HomePage() {
           <div className="card" style={{ padding: '2rem' }}>
             <p className="section-label">What you'll find here</p>
             <ul style={{ display: 'grid', gap: '1rem', color: 'var(--text-muted)' }}>
-              <li><strong style={{ color: 'var(--blush)' }}>My Universe</strong> — AI content creation, WordPress design, and web development.</li>
-              <li><strong style={{ color: 'var(--blush)' }}>Projects</strong> — real work, experiments, and things I'm building.</li>
-              <li><strong style={{ color: 'var(--blush)' }}>Inside MESOVERSE</strong> — a visual journal of my creative journey.</li>
+              <li><strong style={{ color: 'var(--berry)' }}>My Universe</strong> — AI content creation, WordPress design, and web development.</li>
+              <li><strong style={{ color: 'var(--berry)' }}>Projects</strong> — real work, experiments, and things I'm building.</li>
+              <li><strong style={{ color: 'var(--berry)' }}>Inside MESOVERSE</strong> — a visual journal of my creative journey.</li>
             </ul>
           </div>
         </div>
